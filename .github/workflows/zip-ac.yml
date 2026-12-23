@@ -13,7 +13,7 @@ jobs:
       - run: |
           unzip -o ajan-ofisi.zip -d _z
           if [ -d _z/ajan-ofisi ]; then cp -a _z/ajan-ofisi/. . ; else cp -a _z/. . ; fi
-          rm -rf _z ajan-ofisi.zip .github
+          rm -rf _z ajan-ofisi.zip 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
